@@ -37,7 +37,7 @@ run(async () => {
   tx.outputs.forEach((o, i) => {
     outTotal += BigInt(o.capacity);
     const data = tx.outputs_data[i];
-    console.log(`  ${i}: ${ckb(o.capacity)}, ${lockDesc(o.lock)}, type ${o.type ? short(o.type.code_hash) : 'null'}`);
+    console.log(`  ${i}: ${ckb(o.capacity)}, ${lockDesc(o.lock)}, type ${o.type ? lockDesc(o.type).replace(/^lock/, '') : 'null'}`);
     console.log(`     outputs_data[${i}]: ${data} ${utf8(data)} — ${(data.length - 2) / 2} bytes`);
   });
 

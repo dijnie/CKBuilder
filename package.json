@@ -7,9 +7,16 @@
     "wallet:testnet": "node testnet-wallet/gen-testnet-wallet.js",
     "week2:transfer": "node week-02/work/scripts/transfer.js",
     "week2:store": "node week-02/work/scripts/store-data.js",
-    "week2:inspect": "node week-02/work/scripts/inspect-tx.js"
+    "week2:inspect": "node week-02/work/scripts/inspect-tx.js",
+    "week3:mint": "node week-03/work/scripts/issue-token.js",
+    "week3:transfer": "node week-03/work/scripts/transfer-token.js",
+    "week3:balance": "node week-03/work/scripts/token-balance.js",
+    "week3:inspect": "node week-02/work/scripts/inspect-tx.js",
+    "week3:dob-create": "node week-03/work/scripts/create-dob.js",
+    "week3:dob-read": "node week-03/work/scripts/read-dob.js"
   },
   "dependencies": {
-    "@ckb-ccc/core": "^1.14.0"
+    "@ckb-ccc/core": "^1.14.0",
+    "@ckb-ccc/spore": "1.6.0"
   }
 }

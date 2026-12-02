@@ -1,0 +1,25 @@
+
+> ckbuilder@1.0.0 week3:inspect
+> node week-02/work/scripts/inspect-tx.js 0x803096b90064727153a59985cb4f3bd3d1bf6fd2a9a74bf0b6fe57193645a6e5
+
+get_transaction 0x803096b90064727153a59985cb4f3bd3d1bf6fd2a9a74bf0b6fe57193645a6e5
+tx_status: committed, block_hash: 0x9a2c58d52567c856e8c0094400ea0c22e8e124b9eba2ad9b36beb9e7ef5e16b5
+version: 0x0, cell_deps: 2, header_deps: 0, witnesses: 1
+  cell_dep 0: 0xbf6fb53876…9d337f5f#0 (code)
+  cell_dep 1: 0xf8de3bb47d…4aee5d37#0 (dep_group)
+
+inputs (2):
+  0: previous_output 0x84008871c6…35b5ca62#0, since 0x0
+     spends 146 CKB, lock{code_hash 0x9bd7e06f3e…bda3cce8, hash_type type, args 0x57e29c5309b179e5907f3e22b04ef4d1099c0c6c}
+  1: previous_output 0x84008871c6…35b5ca62#1, since 0x0
+     spends 107940.99995047 CKB, lock{code_hash 0x9bd7e06f3e…bda3cce8, hash_type type, args 0x57e29c5309b179e5907f3e22b04ef4d1099c0c6c}
+
+outputs (3):
+  0: 146 CKB, lock{code_hash 0x9bd7e06f3e…bda3cce8, hash_type type, args 0x6453da1ba6199961a1ab4e75b6973725448178c3}, type {code_hash 0x25c29dc317…6c0975bb, hash_type type, args 0xcfb73d966485ff30d5b7e46feb338d80f22da9b9d198851bb11001acfe1d35bb00000000}
+     outputs_data[0]: 0x90d00300000000000000000000000000 (binary) — 16 bytes
+  1: 146 CKB, lock{code_hash 0x9bd7e06f3e…bda3cce8, hash_type type, args 0x57e29c5309b179e5907f3e22b04ef4d1099c0c6c}, type {code_hash 0x25c29dc317…6c0975bb, hash_type type, args 0xcfb73d966485ff30d5b7e46feb338d80f22da9b9d198851bb11001acfe1d35bb00000000}
+     outputs_data[1]: 0xb0710b00000000000000000000000000 (binary) — 16 bytes
+  2: 107794.99994183 CKB, lock{code_hash 0x9bd7e06f3e…bda3cce8, hash_type type, args 0x57e29c5309b179e5907f3e22b04ef4d1099c0c6c}, type null
+     outputs_data[2]: 0x (empty) — 0 bytes
+
+fee = inputs 108086.99995047 CKB - outputs 108086.99994183 CKB = 0.00000864 CKB

@@ -1,0 +1,19 @@
+
+> ckbuilder@1.0.0 week3:mint
+> node week-03/work/scripts/issue-token.js
+
+Owner address: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2hu2w9xzd308jeqle7y2cyaax3pxwqcmqmzgn78
+Owner lock hash: 0xcfb73d966485ff30d5b7e46feb338d80f22da9b9d198851bb11001acfe1d35bb
+xUDT type code_hash: 0x25c29dc317811a6f6f3985a7a9ebc4838bd388d19d0feeecf0bcd60f6c0975bb hash_type: type
+xUDT type args: 0xcfb73d966485ff30d5b7e46feb338d80f22da9b9d198851bb11001acfe1d35bb00000000
+Token id (type script hash): 0x98ede396b40f15900e9385151f0128fc53e06e7b06dcd539d00d53aa0988408f
+Mint amount: 1000000
+Inputs: 1, outputs: 2, cell_deps: 2
+Token cell capacity: 146 CKB
+Token cell data: 0x40420f00000000000000000000000000
+Estimated cycles: 1651536
+Issue-token transaction sent: 0x84008871c693365879770465c1db12a52ed7e813c11de06b329a4c5235b5ca62
+Testnet Explorer: https://testnet.explorer.nervos.org/transaction/0x84008871c693365879770465c1db12a52ed7e813c11de06b329a4c5235b5ca62
+Committed in block: 23255201
+Owner token balance: 1000000 (1 cell)
+Inspect with: npm run week3:inspect -- 0x84008871c693365879770465c1db12a52ed7e813c11de06b329a4c5235b5ca62

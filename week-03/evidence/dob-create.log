@@ -1,0 +1,17 @@
+
+> ckbuilder@1.0.0 week3:dob-create
+> node week-03/work/scripts/create-dob.js
+
+Owner address: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2hu2w9xzd308jeqle7y2cyaax3pxwqcmqmzgn78
+Content: week-03/work/assets/ckbuilder-dob.png (image/png, 196 bytes)
+Content sha256: 0x2ae21bb6157628084426b13c2899b1d5dda22f2aa06a85b441ce2e2e8ac6d5d6
+Spore id: 0xadf463d5e17a7fa775fcccb1e5c257c50858857d431c254f232dabb94532464f
+Spore type: code_hash 0x685a60219309029d01310311dba953d67029170ca4848a4ff638e57002130a0d, hash_type data1
+Inputs: 1, outputs: 2, cell_deps: 2
+Spore cell: output 0, capacity 355 CKB, data 229 bytes
+Estimated cycles: 1770195
+Create-DOB transaction sent: 0x00cfe75960d6c1962e06dab712e304f947475e0665faca0dbcb5f907f7c3152a
+Testnet Explorer: https://testnet.explorer.nervos.org/transaction/0x00cfe75960d6c1962e06dab712e304f947475e0665faca0dbcb5f907f7c3152a
+Committed in block: 23256011
+Read back with: npm run week3:dob-read -- 0xadf463d5e17a7fa775fcccb1e5c257c50858857d431c254f232dabb94532464f
+Inspect with: npm run week3:inspect -- 0x00cfe75960d6c1962e06dab712e304f947475e0665faca0dbcb5f907f7c3152a

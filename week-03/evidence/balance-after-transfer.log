@@ -1,0 +1,7 @@
+
+> ckbuilder@1.0.0 week3:balance
+> node week-03/work/scripts/token-balance.js
+
+Token id: 0x98ede396b40f15900e9385151f0128fc53e06e7b06dcd539d00d53aa0988408f
+owner: 750000 token units in 1 cell(s) — ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2hu2w9xzd308jeqle7y2cyaax3pxwqcmqmzgn78
+receiver: 250000 token units in 1 cell(s) — ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqty20dphfsen9s6r26wwkmfwde9gjqh3sc6pftwp

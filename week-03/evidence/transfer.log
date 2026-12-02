@@ -1,0 +1,19 @@
+
+> ckbuilder@1.0.0 week3:transfer
+> node week-03/work/scripts/transfer-token.js
+
+From: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2hu2w9xzd308jeqle7y2cyaax3pxwqcmqmzgn78
+To:   ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqty20dphfsen9s6r26wwkmfwde9gjqh3sc6pftwp
+Token id: 0x98ede396b40f15900e9385151f0128fc53e06e7b06dcd539d00d53aa0988408f
+Sender token balance before: 1000000
+Inputs: 2, outputs: 3
+  output 0: 146 CKB, token 250000
+  output 1: 146 CKB, token 750000
+  output 2: 107794.99994183 CKB
+Estimated cycles: 1637089
+Token transfer sent: 0x803096b90064727153a59985cb4f3bd3d1bf6fd2a9a74bf0b6fe57193645a6e5
+Testnet Explorer: https://testnet.explorer.nervos.org/transaction/0x803096b90064727153a59985cb4f3bd3d1bf6fd2a9a74bf0b6fe57193645a6e5
+Committed in block: 23255213
+Sender token balance after: 750000
+Receiver token balance after: 250000
+Inspect with: npm run week3:inspect -- 0x803096b90064727153a59985cb4f3bd3d1bf6fd2a9a74bf0b6fe57193645a6e5

@@ -1,0 +1,16 @@
+
+> ckbuilder@1.0.0 week3:dob-read
+> node week-03/work/scripts/read-dob.js 0xadf463d5e17a7fa775fcccb1e5c257c50858857d431c254f232dabb94532464f
+
+Spore id: 0xadf463d5e17a7fa775fcccb1e5c257c50858857d431c254f232dabb94532464f
+Out point: 0x00cfe75960d6c1962e06dab712e304f947475e0665faca0dbcb5f907f7c3152a#0
+Capacity: 355 CKB
+Lock: code_hash 0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8, args 0x57e29c5309b179e5907f3e22b04ef4d1099c0c6c
+Type: code_hash 0x685a60219309029d01310311dba953d67029170ca4848a4ff638e57002130a0d, hash_type data1, args 0xadf463d5e17a7fa775fcccb1e5c257c50858857d431c254f232dabb94532464f
+Raw cell data: 229 bytes, starts 0xe5000000100000001d000000e5000000
+Decoded SporeData:
+  content_type: image/png
+  content: 196 bytes, starts 0x89504e470d0a1a0a
+  cluster_id: none
+Content sha256: 0x2ae21bb6157628084426b13c2899b1d5dda22f2aa06a85b441ce2e2e8ac6d5d6
+Saved content to: week-03/evidence/dob-content.png
