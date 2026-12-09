@@ -6,6 +6,7 @@ A learning log for the CKBuilder program.
 - [Week 1 — TypeScript project](week-01/work/README.md)
 - [Week 2 — Transfer CKB, store data on a Cell, and inspect over RPC](week-02/README.md)
 - [Week 3 — Mint and transfer an xUDT token, and create a Spore DOB](week-03/README.md)
+- [Week 4 — Build a simple hash lock, with accepted and rejected unlocks](week-04/README.md)
 
 ## Shared Pudge Testnet wallet
 

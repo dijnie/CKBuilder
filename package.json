@@ -13,7 +13,14 @@
     "week3:balance": "node week-03/work/scripts/token-balance.js",
     "week3:inspect": "node week-02/work/scripts/inspect-tx.js",
     "week3:dob-create": "node week-03/work/scripts/create-dob.js",
-    "week3:dob-read": "node week-03/work/scripts/read-dob.js"
+    "week3:dob-read": "node week-03/work/scripts/read-dob.js",
+    "week4:test": "cd week-04/work && pnpm test -- hash-lock.mock.test.ts --runInBand 2>&1 | tee ../evidence/mock-test.log",
+    "week4:deploy": "cd week-04/work && pnpm run deploy -- --network testnet --privkey-file ../../testnet-wallet/pudge.key --yes 2>&1 | tee ../evidence/deploy-testnet.log",
+    "week4:fund": "cd week-04/work && node scripts/hash-lock-cli.js fund ckbuilder-week4 300 2>&1 | tee ../evidence/fund.log",
+    "week4:reject": "cd week-04/work && node scripts/hash-lock-cli.js unlock ckbuilder-week4 wrong-preimage 100 2>&1 | tee ../evidence/unlock-reject.log",
+    "week4:accept": "cd week-04/work && node scripts/hash-lock-cli.js unlock ckbuilder-week4 ckbuilder-week4 100 2>&1 | tee ../evidence/unlock-accept.log",
+    "week4:inspect": "cd week-04/work && node scripts/hash-lock-cli.js inspect $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/unlock-accept.log | tail -1 | cut -d' ' -f3) 2>&1 | tee ../evidence/inspect-accept.log",
+    "week4:debug": "cd week-04/work && offckb debug --network testnet --tx-hash $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/unlock-accept.log | tail -1 | cut -d' ' -f3) 2>&1 | tee ../evidence/debug-accept.log"
   },
   "dependencies": {
     "@ckb-ccc/core": "^1.14.0",

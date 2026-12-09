@@ -1,0 +1,53 @@
+$ node scripts/build-all.js && node scripts/deploy.js -- --network testnet --privkey-file ../../testnet-wallet/pudge.key
+Building 1 contract(s): hash-lock
+
+📦 Building contract: hash-lock
+Building hash-lock from contracts/hash-lock/src/index.ts...
+  📦 Bundling with esbuild...
+  🔧 Compiling to bytecode...
+  ✅ Contract 'hash-lock' built successfully!
+     📄 JavaScript: dist/hash-lock.js
+     🔗 Bytecode: dist/hash-lock.bc
+✅ Successfully built: hash-lock
+
+🎉 All contracts built successfully!
+🚀 Deploying contracts...
+   📁 Target: dist
+   📄 Output: deployment
+   🌐 Network: testnet
+   🔑 Custom private key: provided
+
+💻 Running: offckb deploy --network testnet --target dist --output deployment --privkey 0x<redacted>
+
+🚀 Preparing to deploy 1 contract(s):
+   📄 hash-lock.bc
+
+   📁 Deployment artifacts will be saved to: /home/tid/CKBuilder/week-04/work/deployment
+   🌐 Network: testnet
+   🔑 Using custom private key
+   🔄 Type ID: disabled (immutable)
+? Are you sure you want to deploy these contracts? (Y/n) y
+contract hash-lock.bc deployed, tx hash: 0x39fdf78c812e5a1f395e336eb7b452c4296dd8ad3227797b5578a2f7f649a7f7
+wait for tx confirmed on-chain...
+tx committed.
+
+📦 Saving deployment artifacts for 1 contract(s)...
+- 📄 Saving artifacts for hash-lock.bc...
+- hash-lock.bc deployment.toml file /home/tid/CKBuilder/week-04/work/deployment/testnet/hash-lock.bc/deployment.toml generated successfully.
+- Migration json file /home/tid/CKBuilder/week-04/work/deployment/testnet/hash-lock.bc/migrations/2026-12-08-214137.json generated successfully.
+- ✅ Successfully saved artifacts for hash-lock.bc
+- 📄 Script info file generated: /home/tid/CKBuilder/week-04/work/deployment/scripts.json
+
+🎉 All deployment artifacts saved successfully!
+File /tmp/simple-lock-system-scripts-stMbGJ/system-scripts.json generated successfully.
+
+🎉 Deployment completed successfully!
+📁 Deployment artifacts saved to: deployment/
+🔄 Contract deployment synchronized: frontend/deployment/scripts.json
+🔄 System scripts synchronized: frontend/deployment/system-scripts.json
+📍 Contract OutPoint: 0x39fdf78c812e5a1f395e336eb7b452c4296dd8ad3227797b5578a2f7f649a7f7:0
+📍 ckb-js-vm OutPoint: 0x756fdaf0d1ba1d2e03dc13c71c967b24021bc054893a766ccee6879c468892d2:0
+
+💡 Next steps:
+   - Restart the frontend so it loads the synchronized artifact
+   - Confirm both dependency OutPoints are reported as ready

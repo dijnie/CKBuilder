@@ -1,0 +1,22 @@
+Preimage:          "ckbuilder-week4" (0x636b6275696c6465722d7765656b34)
+blake2b(preimage): 0x2851fe86f6cdf1a69a3bcdcbbf41f835e6cac8628accb429b95346a92bce443f
+Lock Script:
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args (67 bytes):
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  cd262cb39d9e83f63e5415a56a23982fb6ae79b993e3cf371c12fad71dd23519 (hash-lock.bc code hash)
+    [34]     04 (hash type: data2)
+    [35..67) 2851fe86f6cdf1a69a3bcdcbbf41f835e6cac8628accb429b95346a92bce443f (expected preimage hash)
+Network: testnet
+Address: ckt1qqlfk6l2mynmaa30edt0p3ulf773kuulxtwjy2l2cyxngmefrzldwqgqqrxjvt9nnk0g8a372s26263rnqhmdtnehxf78nehrsf044ca6g63jppg28lgdakd7xnf5w7dewl5r7p4um9vsc52ej6znw2ng65jhnjy8ul5xmds
+
+Witness preimage:  "wrong-preimage" (0x77726f6e672d707265696d616765)
+blake2b(witness):  0xf076e8945c410164930adfda4cc0024f3a36c2b6aeeec4edece7b9bb23c7811e
+Recipient:         ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqty20dphfsen9s6r26wwkmfwde9gjqh3sc6pftwp
+Inputs: 1, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Inputs[0].Lock, cause: ValidationFailure: see error code 11 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7.html#11 })
+
+Script exit code: 11

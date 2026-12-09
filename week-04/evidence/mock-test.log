@@ -1,0 +1,41 @@
+$ node scripts/build-all.js && jest -- hash-lock.mock.test.ts --runInBand
+Building 1 contract(s): hash-lock
+
+📦 Building contract: hash-lock
+Building hash-lock from contracts/hash-lock/src/index.ts...
+  📦 Bundling with esbuild...
+  🔧 Compiling to bytecode...
+  ✅ Contract 'hash-lock' built successfully!
+     📄 JavaScript: dist/hash-lock.js
+     🔗 Bytecode: dist/hash-lock.bc
+✅ Successfully built: hash-lock
+
+🎉 All contracts built successfully!
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Script log: [DEBUG] hash-lock script loaded: "0x780000001000000030000000310000004c736f2837068630324e09ca3b6b6a7189eddbc36dfe55bad3a762ce1b87d22a04430000000000cd262cb39d9e83f63e5415a56a23982fb6ae79b993e3cf371c12fad71dd2351904106911e4f83e790e1eb2f39bdff23c1db43ed5af9219f763e571389af21259ca"
+    ║ Run result: 0
+    ║ All cycles: 13086867(12.5M)
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+PASS tests/hash-lock.mock.test.ts
+  hash-lock contract
+    ✓ should execute successfully (266 ms)
+    ✓ should reject an incorrect preimage with exit code 11 (302 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        2.767 s, estimated 3 s
+Ran all test suites matching /hash-lock.mock.test.ts|--runInBand/i.
