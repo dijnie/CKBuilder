@@ -1,0 +1,6 @@
+Transaction 0xd34aff28ca07458b98c67899de736730e753117a986b34b7a8c5fbd768260bb3 not found in local cache, fetching from https://testnet.ckb.dev ..
+=== Input[0].Lock ===
+
+Script log: [DEBUG] hash-lock script loaded: "0x780000001000000030000000310000003e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed701430000000000cd262cb39d9e83f63e5415a56a23982fb6ae79b993e3cf371c12fad71dd23519042851fe86f6cdf1a69a3bcdcbbf41f835e6cac8628accb429b95346a92bce443f"
+Run result: 0
+All cycles: 13085228(12.5M)

@@ -1,0 +1,18 @@
+Preimage:          "ckbuilder-week4" (0x636b6275696c6465722d7765656b34)
+blake2b(preimage): 0x2851fe86f6cdf1a69a3bcdcbbf41f835e6cac8628accb429b95346a92bce443f
+Lock Script:
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args (67 bytes):
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  cd262cb39d9e83f63e5415a56a23982fb6ae79b993e3cf371c12fad71dd23519 (hash-lock.bc code hash)
+    [34]     04 (hash type: data2)
+    [35..67) 2851fe86f6cdf1a69a3bcdcbbf41f835e6cac8628accb429b95346a92bce443f (expected preimage hash)
+Network: testnet
+Address: ckt1qqlfk6l2mynmaa30edt0p3ulf773kuulxtwjy2l2cyxngmefrzldwqgqqrxjvt9nnk0g8a372s26263rnqhmdtnehxf78nehrsf044ca6g63jppg28lgdakd7xnf5w7dewl5r7p4um9vsc52ej6znw2ng65jhnjy8ul5xmds
+Funder:  ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2hu2w9xzd308jeqle7y2cyaax3pxwqcmqmzgn78
+
+Funding tx sent: 0xb2f7336f4624e517ca0cb7ffa1a489ed513084045bdf7582ce6f50ef029cc8dc
+Explorer: https://testnet.explorer.nervos.org/transaction/0xb2f7336f4624e517ca0cb7ffa1a489ed513084045bdf7582ce6f50ef029cc8dc
+Committed in block: 23323854
+Hash-lock balance: 300 CKB (ckt1qqlfk6l2mynmaa30edt0p3ulf773kuulxtwjy2l2cyxngmefrzldwqgqqrxjvt9nnk0g8a372s26263rnqhmdtnehxf78nehrsf044ca6g63jppg28lgdakd7xnf5w7dewl5r7p4um9vsc52ej6znw2ng65jhnjy8ul5xmds)
