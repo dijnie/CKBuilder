@@ -20,7 +20,15 @@
     "week4:reject": "cd week-04/work && node scripts/hash-lock-cli.js unlock ckbuilder-week4 wrong-preimage 100 2>&1 | tee ../evidence/unlock-reject.log",
     "week4:accept": "cd week-04/work && node scripts/hash-lock-cli.js unlock ckbuilder-week4 ckbuilder-week4 100 2>&1 | tee ../evidence/unlock-accept.log",
     "week4:inspect": "cd week-04/work && node scripts/hash-lock-cli.js inspect $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/unlock-accept.log | tail -1 | cut -d' ' -f3) 2>&1 | tee ../evidence/inspect-accept.log",
-    "week4:debug": "cd week-04/work && offckb debug --network testnet --tx-hash $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/unlock-accept.log | tail -1 | cut -d' ' -f3) 2>&1 | tee ../evidence/debug-accept.log"
+    "week4:debug": "cd week-04/work && offckb debug --network testnet --tx-hash $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/unlock-accept.log | tail -1 | cut -d' ' -f3) 2>&1 | tee ../evidence/debug-accept.log",
+    "week5:app": "node week-05/work/app/server.js",
+    "week5:wallet": "node week-05/work/scripts/proof-cli.js wallet",
+    "week5:certify": "node week-05/work/scripts/proof-cli.js certify week-05/work/assets/original.png 2>&1 | tee week-05/evidence/certify.log",
+    "week5:verify": "node week-05/work/scripts/proof-cli.js verify week-05/work/assets/original.png 2>&1 | tee week-05/evidence/verify-original.log",
+    "week5:verify-edited": "node week-05/work/scripts/proof-cli.js verify week-05/work/assets/edited.png 2>&1 | tee week-05/evidence/verify-edited.log",
+    "week5:show": "node week-05/work/scripts/proof-cli.js show $(grep -oE \"^Proof 0x[0-9a-f]{64}:[0-9]+\" week-05/evidence/certify.log | tail -1 | cut -d\" \" -f2) 2>&1 | tee week-05/evidence/show.log",
+    "week5:list": "node week-05/work/scripts/proof-cli.js list 2>&1 | tee week-05/evidence/list.log",
+    "week5:inspect": "node week-02/work/scripts/inspect-tx.js $(echo $(grep -oE \"^Proof 0x[0-9a-f]{64}:[0-9]+\" week-05/evidence/certify.log | tail -1 | cut -d\" \" -f2) | cut -d: -f1) 2>&1 | tee week-05/evidence/inspect-certify.log"
   },
   "dependencies": {
     "@ckb-ccc/core": "^1.14.0",
