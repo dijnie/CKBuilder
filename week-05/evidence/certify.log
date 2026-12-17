@@ -1,0 +1,14 @@
+Image:   original.png (image/png, 4859 bytes)
+SHA-256: 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda
+
+Certify tx sent: 0x71fa517bf3010bd85e4393ed112f9226c04de25989ca0af64d671f5053635fbd
+Proof Cell: 113 CKB = 8 (capacity) + 53 (secp256k1 lock) + 52 (data) bytes
+Fee: 516 shannons
+Proof 0x71fa517bf3010bd85e4393ed112f9226c04de25989ca0af64d671f5053635fbd:0  [live]
+  image SHA-256: 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda
+  label:         "original.png"
+  block:         23417304  at 2026-12-17T13:42:36.663Z
+  certifier:     ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2hu2w9xzd308jeqle7y2cyaax3pxwqcmqmzgn78
+  capacity:      113 CKB
+  data (hex):    0x636b6270726f6f66ee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda6f726967696e616c2e706e67
+  explorer:      https://testnet.explorer.nervos.org/transaction/0x71fa517bf3010bd85e4393ed112f9226c04de25989ca0af64d671f5053635fbd

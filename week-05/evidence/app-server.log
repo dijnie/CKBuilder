@@ -1,0 +1,7 @@
+Image proof of existence running at http://127.0.0.1:5176 (Pudge Testnet)
+GET /api/verify 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda -> VERIFIED
+GET /api/verify 0x9aff54d308a9fcd63fa820175db24fd7a9f753fe5a89c7cce6ec056ee4920dfa -> NOT CERTIFIED
+GET /api/verify 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda -> NOT CERTIFIED
+POST /api/certify 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda -> already certified in 0x71fa517bf3010bd85e4393ed112f9226c04de25989ca0af64d671f5053635fbd:0 (1276 ms)
+POST /api/certify: The image hash must be 32 bytes of hex (a SHA-256 digest).
+GET /api/verify: Unknown address format nope
