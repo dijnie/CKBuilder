@@ -1,0 +1,46 @@
+$ node scripts/build-all.js && node scripts/deploy.js -- --network testnet --privkey-file ../../testnet-wallet/pudge.key --yes
+Building 1 contract(s): proof-type
+
+📦 Building contract: proof-type
+Building proof-type from contracts/proof-type/src/index.ts...
+  📦 Bundling with esbuild...
+  🔧 Compiling to bytecode...
+  ✅ Contract 'proof-type' built successfully!
+     📄 JavaScript: dist/proof-type.js
+     🔗 Bytecode: dist/proof-type.bc
+✅ Successfully built: proof-type
+
+🎉 All contracts built successfully!
+🚀 Deploying contracts...
+   📁 Target: dist
+   📄 Output: deployment
+   🌐 Network: testnet
+   🔑 Custom private key: provided
+
+💻 Running: offckb deploy --network testnet --target dist --output deployment --yes --privkey 0x<redacted>
+
+🚀 Preparing to deploy 1 contract(s):
+   📄 proof-type.bc
+
+   📁 Deployment artifacts will be saved to: /home/tid/CKBuilder/week-06/work/deployment
+   🌐 Network: testnet
+   🔑 Using custom private key
+   🔄 Type ID: disabled (immutable)
+contract proof-type.bc deployed, tx hash: 0xa625c2cd816f6a06cc5e66a13ae58c354e675662c28d6aac779e587cda1821fd
+wait for tx confirmed on-chain...
+tx committed.
+
+📦 Saving deployment artifacts for 1 contract(s)...
+- 📄 Saving artifacts for proof-type.bc...
+- proof-type.bc deployment.toml file /home/tid/CKBuilder/week-06/work/deployment/testnet/proof-type.bc/deployment.toml generated successfully.
+- Migration json file /home/tid/CKBuilder/week-06/work/deployment/testnet/proof-type.bc/migrations/2026-12-24-133432.json generated successfully.
+- ✅ Successfully saved artifacts for proof-type.bc
+- 📄 Script info file generated: /home/tid/CKBuilder/week-06/work/deployment/scripts.json
+
+🎉 All deployment artifacts saved successfully!
+File /tmp/simple-lock-system-scripts-REz1Bh/system-scripts.json generated successfully.
+
+🎉 Deployment completed successfully!
+📁 Deployment artifacts saved to: deployment/
+📍 Contract OutPoint: 0xa625c2cd816f6a06cc5e66a13ae58c354e675662c28d6aac779e587cda1821fd:0
+📍 ckb-js-vm OutPoint: 0x756fdaf0d1ba1d2e03dc13c71c967b24021bc054893a766ccee6879c468892d2:0

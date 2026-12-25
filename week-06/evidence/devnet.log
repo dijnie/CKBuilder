@@ -1,0 +1,140 @@
+=== certify (should be ACCEPTED)
+Network: devnet
+Type Script (proof-type):
+  code_hash: 0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Certifier: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqvwg2cen8extgq8s5puft8vf40px3f599cytcyd8
+Image:     ../../week-05/work/assets/original.png
+Data:      52 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+Capacity:  181 CKB (minimum for lock + type + data)
+Inputs: 1, outputs: 2
+
+ACCEPTED: tx sent: 0x426bc4d3e64da125936aa37a03fe96b2c66af0b21213b5a9636a1518e8d99246
+Committed in block: 4761
+Proof 0x426bc4d3e64da125936aa37a03fe96b2c66af0b21213b5a9636a1518e8d99246:0
+
+=== bad short (should be REJECTED)
+Network: devnet
+Type Script (proof-type):
+  code_hash: 0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (short): 24 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83, label ""
+Inputs: 2, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 10 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/ac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46.html#10 })
+
+Script exit code: 10 (data shorter than marker + hash)
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0x6c24d91abf1404a2f62512504b5745bd99bbdd323f67da2afd36bd6f8b01c346
+Mock transaction for ckb-debugger: ../evidence/devnet-bad-short.mock.json
+
+=== bad marker (should be REJECTED)
+Network: devnet
+Type Script (proof-type):
+  code_hash: 0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (marker): 52 bytes: marker "notproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+Inputs: 2, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 11 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/ac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46.html#11 })
+
+Script exit code: 11 (data does not start with "ckbproof")
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0x16d95d3fb0b289f88860a69c2fd9cdc8560998c204859f5919224fafcd392d65
+Mock transaction for ckb-debugger: ../evidence/devnet-bad-marker.mock.json
+
+=== bad long-label (should be REJECTED)
+Network: devnet
+Type Script (proof-type):
+  code_hash: 0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (long-label): 105 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+Inputs: 2, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 12 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/ac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46.html#12 })
+
+Script exit code: 12 (label longer than 64 bytes)
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0x6d5706bd9340d8bc9d281ec338d1693b85c5705676b50baab3bad063bd8e670d
+Mock transaction for ckb-debugger: ../evidence/devnet-bad-long-label.mock.json
+
+=== bad utf8 (should be REJECTED)
+Network: devnet
+Type Script (proof-type):
+  code_hash: 0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (utf8): 43 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "f�("
+Inputs: 2, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 13 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/ac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46.html#13 })
+
+Script exit code: 13 (label is not valid UTF-8)
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0xd55af41214d1f72e0210f6734375388669daf0bc28cc00a1c3b1dfb9a3a192e1
+Mock transaction for ckb-debugger: ../evidence/devnet-bad-utf8.mock.json
+
+=== modify 0x426bc4d3e64da125936aa37a03fe96b2c66af0b21213b5a9636a1518e8d99246:0 (should be REJECTED with 14)
+Network: devnet
+Type Script (proof-type):
+  code_hash: 0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+Spending proof 0x426bc4d3e64da125936aa37a03fe96b2c66af0b21213b5a9636a1518e8d99246:0: 52 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+New data: 51 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "renamed.png"
+Inputs: 2, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 14 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/ac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46.html#14 })
+
+Script exit code: 14 (proof modified)
+Failing script group: Inputs[0].Type
+Unsent tx hash: 0xca90c683b7f4e212e7ce48c4be3dbba1ec031d3c91b155e0f5827b12ba6e7760
+Mock transaction for ckb-debugger: ../evidence/devnet-modify.mock.json
+
+=== destroy 0x426bc4d3e64da125936aa37a03fe96b2c66af0b21213b5a9636a1518e8d99246:0 (should be ACCEPTED)
+Network: devnet
+Type Script (proof-type):
+  code_hash: 0xac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+Spending proof 0x426bc4d3e64da125936aa37a03fe96b2c66af0b21213b5a9636a1518e8d99246:0: 52 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+Capacity back to the certifier: 180.9999957 CKB
+Inputs: 1, outputs: 1
+
+ACCEPTED: tx sent: 0x5866c9b813259aa3c447101c8f0c1ac454c26d31873ea8b6d83c5831934d0f45
+Committed in block: 4767

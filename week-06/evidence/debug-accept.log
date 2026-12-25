@@ -1,0 +1,14 @@
+=== Input[0].Lock ===
+
+Run result: 0
+All cycles: 1646560(1.6M)
+=== Input[1].Lock ===
+
+Run result: 0
+All cycles: 1646560(1.6M)
+=== Output[0].Type ===
+
+Script log: [DEBUG] proof-type: 0 group input(s), 1 group output(s)
+Script log: [DEBUG] proof-type: group output #0 ok, 12-byte label
+Run result: 0
+All cycles: 12705603(12.1M)

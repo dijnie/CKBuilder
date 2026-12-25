@@ -1,0 +1,19 @@
+Network: testnet
+Type Script (proof-type):
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Certifier: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsq2hu2w9xzd308jeqle7y2cyaax3pxwqcmqmzgn78
+Image:     ../../week-05/work/assets/original.png
+Data:      52 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+Capacity:  181 CKB (minimum for lock + type + data)
+Inputs: 2, outputs: 2
+
+ACCEPTED: tx sent: 0x87458dfa31df51dc28d509058a0166807ac701ae58780f0c7d77c5c9cc411b71
+Explorer: https://testnet.explorer.nervos.org/transaction/0x87458dfa31df51dc28d509058a0166807ac701ae58780f0c7d77c5c9cc411b71
+Committed in block: 23492887
+Proof 0x87458dfa31df51dc28d509058a0166807ac701ae58780f0c7d77c5c9cc411b71:0

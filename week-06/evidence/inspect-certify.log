@@ -1,0 +1,13 @@
+Transaction 0x87458dfa31df51dc28d509058a0166807ac701ae58780f0c7d77c5c9cc411b71 (testnet)
+Status: committed, block: 23492887
+cell_deps:
+  #0 0x756fdaf0d1ba1d2e03dc13c71c967b24021bc054893a766ccee6879c468892d2:0 (code)
+  #1 0xa625c2cd816f6a06cc5e66a13ae58c354e675662c28d6aac779e587cda1821fd:0 (code)
+  #2 0xf8de3bb47d055cdf460d93a2a6e1b05f7432f9777c8c474abf4eec1d4aee5d37:0 (depGroup)
+inputs:
+  #0 0x7e234a850c983221cf258c23c459e1710ac444d4b1ad80b8f6ad84b6634285e6:1  89.99998689 CKB
+  #1 0xa625c2cd816f6a06cc5e66a13ae58c354e675662c28d6aac779e587cda1821fd:1  49734.99933147 CKB
+outputs:
+  #0 181 CKB  type=proof-type
+      data 52 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+  #1 49643.99931113 CKB  type=none
