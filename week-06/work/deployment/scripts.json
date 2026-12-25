@@ -1,0 +1,37 @@
+{
+  "devnet": {
+    "proof-type.bc": {
+      "codeHash": "0xe4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0xbac82ffd8928bb62b3ede67f10c7de0da18d171291d908371b1e818f53906ece",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    }
+  },
+  "testnet": {
+    "proof-type.bc": {
+      "codeHash": "0xe4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0xa625c2cd816f6a06cc5e66a13ae58c354e675662c28d6aac779e587cda1821fd",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    }
+  },
+  "mainnet": {}
+}

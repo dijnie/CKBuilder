@@ -1,0 +1,19 @@
+Network: testnet
+Type Script (proof-type):
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+Spending proof 0x87458dfa31df51dc28d509058a0166807ac701ae58780f0c7d77c5c9cc411b71:0: 52 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+New data: 51 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "renamed.png"
+Inputs: 2, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 14 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7.html#14 })
+
+Script exit code: 14 (proof modified)
+Failing script group: Inputs[0].Type
+Unsent tx hash: 0xb96435a8fbb3d59c4943a52cc82a5576804ecf32243905460fb57a9d6cbdfba7
+Mock transaction for ckb-debugger: ../evidence/testnet-modify.mock.json

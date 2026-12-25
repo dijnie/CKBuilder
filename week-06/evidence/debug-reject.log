@@ -1,0 +1,20 @@
+=== short
+Script log: [DEBUG] proof-type: 0 group input(s), 1 group output(s)
+Script log: [ERROR] proof-type: group output #0 (24 bytes): data is shorter than marker + 32-byte hash
+Run result: 10
+All cycles: 12632864(12.0M)
+=== marker
+Script log: [DEBUG] proof-type: 0 group input(s), 1 group output(s)
+Script log: [ERROR] proof-type: group output #0 (52 bytes): data does not start with "ckbproof"
+Run result: 11
+All cycles: 12633237(12.0M)
+=== long-label
+Script log: [DEBUG] proof-type: 0 group input(s), 1 group output(s)
+Script log: [ERROR] proof-type: group output #0 (105 bytes): label is longer than 64 bytes
+Run result: 12
+All cycles: 12665379(12.1M)
+=== utf8
+Script log: [DEBUG] proof-type: 0 group input(s), 1 group output(s)
+Script log: [ERROR] proof-type: group output #0 (43 bytes): label is not valid UTF-8
+Run result: 13
+All cycles: 12676958(12.1M)

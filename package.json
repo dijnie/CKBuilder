@@ -28,7 +28,20 @@
     "week5:verify-edited": "node week-05/work/scripts/proof-cli.js verify week-05/work/assets/edited.png 2>&1 | tee week-05/evidence/verify-edited.log",
     "week5:show": "node week-05/work/scripts/proof-cli.js show $(grep -oE \"^Proof 0x[0-9a-f]{64}:[0-9]+\" week-05/evidence/certify.log | tail -1 | cut -d\" \" -f2) 2>&1 | tee week-05/evidence/show.log",
     "week5:list": "node week-05/work/scripts/proof-cli.js list 2>&1 | tee week-05/evidence/list.log",
-    "week5:inspect": "node week-02/work/scripts/inspect-tx.js $(echo $(grep -oE \"^Proof 0x[0-9a-f]{64}:[0-9]+\" week-05/evidence/certify.log | tail -1 | cut -d\" \" -f2) | cut -d: -f1) 2>&1 | tee week-05/evidence/inspect-certify.log"
+    "week5:inspect": "node week-02/work/scripts/inspect-tx.js $(echo $(grep -oE \"^Proof 0x[0-9a-f]{64}:[0-9]+\" week-05/evidence/certify.log | tail -1 | cut -d\" \" -f2) | cut -d: -f1) 2>&1 | tee week-05/evidence/inspect-certify.log",
+    "week6:test": "cd week-06/work && pnpm test 2>&1 | tee ../evidence/mock-test.log",
+    "week6:devnet-deploy": "cd week-06/work && pnpm run deploy -- --network devnet --yes 2>&1 | tee ../evidence/deploy-devnet.log",
+    "week6:devnet": "cd week-06/work && bash scripts/devnet-run.sh 2>&1 | tee ../evidence/devnet.log",
+    "week6:node-log": "grep 'proof-type' ~/.local/share/offckb-nodejs/devnet/data/logs/run.log | tail -n 14 | tee week-06/evidence/devnet-node.log",
+    "week6:deploy": "cd week-06/work && pnpm run deploy -- --network testnet --privkey-file ../../testnet-wallet/pudge.key --yes 2>&1 | tee ../evidence/deploy-testnet.log",
+    "week6:certify": "cd week-06/work && node scripts/proof-type-cli.js certify ../../week-05/work/assets/original.png 2>&1 | tee ../evidence/certify.log",
+    "week6:inspect": "cd week-06/work && node scripts/proof-type-cli.js inspect $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/certify.log | tail -1 | cut -d' ' -f3) 2>&1 | tee ../evidence/inspect-certify.log",
+    "week6:debug-accept": "cd week-06/work && offckb debug --network testnet --tx-hash $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/certify.log | tail -1 | cut -d' ' -f3) 2>&1 | tee ../evidence/debug-accept.log",
+    "week6:reject": "cd week-06/work && for k in short marker long-label utf8; do echo \"=== bad $k\"; node scripts/proof-type-cli.js bad $k; echo; done 2>&1 | tee ../evidence/reject.log",
+    "week6:debug-reject": "cd week-06/work && for k in short marker long-label utf8; do echo \"=== $k\"; ckb-debugger --tx-file ../evidence/testnet-bad-$k.mock.json --cell-index 0 --cell-type output --script-group-type type; done 2>&1 | tee ../evidence/debug-reject.log",
+    "week6:modify": "cd week-06/work && node scripts/proof-type-cli.js modify $(grep -oE 'tx sent: 0x[0-9a-f]{64}' ../evidence/certify.log | tail -1 | cut -d' ' -f3):0 renamed.png 2>&1 | tee ../evidence/modify.log",
+    "week6:debug-modify": "cd week-06/work && ckb-debugger --tx-file ../evidence/testnet-modify.mock.json --cell-index 0 --cell-type input --script-group-type type 2>&1 | tee ../evidence/debug-modify.log",
+    "week6:cycles": "cd week-06/work && (echo '=== default limit'; ckb-debugger --tx-file ../evidence/testnet-bad-long-label.mock.json --cell-index 0 --cell-type output --script-group-type type; echo; echo '=== --max-cycles 5000000'; ckb-debugger --tx-file ../evidence/testnet-bad-long-label.mock.json --cell-index 0 --cell-type output --script-group-type type --max-cycles 5000000) 2>&1 | tee ../evidence/cycles.log"
   },
   "dependencies": {
     "@ckb-ccc/core": "^1.14.0",

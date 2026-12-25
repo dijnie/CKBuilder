@@ -1,0 +1,4 @@
+Script log: [DEBUG] proof-type: 1 group input(s), 1 group output(s)
+Script log: [ERROR] proof-type: proofs cannot be modified (1 in, 1 out)
+Run result: 14
+All cycles: 12648277(12.1M)

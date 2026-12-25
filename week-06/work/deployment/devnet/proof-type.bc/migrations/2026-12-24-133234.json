@@ -1,0 +1,12 @@
+{
+  "cell_recipes": [
+    {
+      "name": "proof-type.bc",
+      "tx_hash": "0xbac82ffd8928bb62b3ede67f10c7de0da18d171291d908371b1e818f53906ece",
+      "index": 0,
+      "occupied_capacity": 2911600000000,
+      "data_hash": "0xe4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596"
+    }
+  ],
+  "dep_group_recipes": []
+}

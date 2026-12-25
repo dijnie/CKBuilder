@@ -1,0 +1,8 @@
+=== default limit
+Script log: [DEBUG] proof-type: 0 group input(s), 1 group output(s)
+Script log: [ERROR] proof-type: group output #0 (105 bytes): label is longer than 64 bytes
+Run result: 12
+All cycles: 12665379(12.1M)
+
+=== --max-cycles 5000000
+Run result: cycles error: max cycles exceeded

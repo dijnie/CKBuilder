@@ -1,0 +1,279 @@
+$ node scripts/build-all.js && jest
+Building 1 contract(s): proof-type
+
+📦 Building contract: proof-type
+Building proof-type from contracts/proof-type/src/index.ts...
+  📦 Bundling with esbuild...
+  🔧 Compiling to bytecode...
+  ✅ Contract 'proof-type' built successfully!
+     📄 JavaScript: dist/proof-type.js
+     🔗 Bytecode: dist/proof-type.bc
+✅ Successfully built: proof-type
+
+🎉 All contracts built successfully!
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: output type script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Script log: [DEBUG] proof-type: 0 group input(s), 1 group output(s)
+    ║ Script log: [DEBUG] proof-type: group output #0 ok, 12-byte label
+    ║ Run result: 0
+    ║ All cycles: 12709833(12.1M)
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: output type script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Script log: [DEBUG] proof-type: 0 group input(s), 2 group output(s)
+    ║ Script log: [DEBUG] proof-type: group output #0 ok, 5-byte label
+    ║ Script log: [DEBUG] proof-type: group output #1 ok, 5-byte label
+    ║ Run result: 0
+    ║ All cycles: 12801063(12.2M)
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: output type script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Script log: [DEBUG] proof-type: 0 group input(s), 2 group output(s)
+    ║ Script log: [DEBUG] proof-type: group output #0 ok, 0-byte label
+    ║ Script log: [DEBUG] proof-type: group output #1 ok, 64-byte label
+    ║ Run result: 0
+    ║ All cycles: 13022792(12.4M)
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input type script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Script log: [DEBUG] proof-type: 1 group input(s), 0 group output(s)
+    ║ Script log: [DEBUG] proof-type: destroying 1 proof(s)
+    ║ Run result: 0
+    ║ All cycles: 12626443(12.0M)
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+  console.log
+    
+    ╔════════════════════════════════════════════════════════
+    ║ Script Verification Summary
+    ║ Type: input lock script
+    ║ Index: 0
+    ╠════════════════════════════════════════════════════════
+    ║ STDOUT:
+    ║ Run result: 0
+    ║ All cycles: 543
+    ╠════════════════════════════════════════════════════════
+    ║ STDERR:
+    ║ 
+    ╚════════════════════════════════════════════════════════
+
+      at ScriptVerificationResult.reportSummary (node_modules/.pnpm/ckb-testtool@0.1.4_typescript@5.8.3/node_modules/ckb-testtool/dist.commonjs/unittest/core.js:112:17)
+
+PASS tests/proof-type.mock.test.ts
+  proof-type contract
+    ✓ accepts a new proof (316 ms)
+    ✓ accepts two proofs in one transaction (one script group) (274 ms)
+    ✓ accepts an empty label and a 64-byte UTF-8 label (262 ms)
+    ✓ accepts destroying a proof (263 ms)
+    ✓ rejects data shorter than marker + hash with code 10 (255 ms)
+    ✓ rejects a wrong marker with code 11 (271 ms)
+    ✓ rejects a 65-byte label with code 12 (305 ms)
+    ✓ rejects a label that is not UTF-8 with code 13 (258 ms)
+    ✓ rejects modifying a proof with code 14 (246 ms)
+    ✓ checks every output in the group, not only the first (247 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       10 passed, 10 total
+Snapshots:   0 total
+Time:        4.997 s, estimated 5 s
+Ran all test suites.

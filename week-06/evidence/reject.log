@@ -1,0 +1,84 @@
+=== bad short
+Network: testnet
+Type Script (proof-type):
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (short): 24 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83, label ""
+Inputs: 1, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 10 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7.html#10 })
+
+Script exit code: 10 (data shorter than marker + hash)
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0x2d25ef823fd4152037177880683c740170d944e76d62347e6317b8611285d0a6
+Mock transaction for ckb-debugger: ../evidence/testnet-bad-short.mock.json
+
+=== bad marker
+Network: testnet
+Type Script (proof-type):
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (marker): 52 bytes: marker "notproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "original.png"
+Inputs: 1, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 11 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7.html#11 })
+
+Script exit code: 11 (data does not start with "ckbproof")
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0x9a6bb0a066d00356a4ef100247f711e28d2c6e25c88504a8a1c9d8f92cb00885
+Mock transaction for ckb-debugger: ../evidence/testnet-bad-marker.mock.json
+
+=== bad long-label
+Network: testnet
+Type Script (proof-type):
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (long-label): 105 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+Inputs: 1, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 12 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7.html#12 })
+
+Script exit code: 12 (label longer than 64 bytes)
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0xbf45556a202a10fba9591065d369789ef174c627763868ee3e28cb69cd65a2a6
+Mock transaction for ckb-debugger: ../evidence/testnet-bad-long-label.mock.json
+
+=== bad utf8
+Network: testnet
+Type Script (proof-type):
+  code_hash: 0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7  (ckb-js-vm)
+  hash_type: type
+  args:      0x0000e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a59604
+    [0..2)   0000 (ckb-js-vm flags)
+    [2..34)  e4886bf704383188028aae6759a2f36881a5a6d2ec666dbbe5fa48c97a38a596 (proof-type.bc code hash)
+    [34]     04 (hash type: data2)
+
+Malformed proof (utf8): 43 bytes: marker "ckbproof", hash 0xee69c5d4f1fedd32d81371eae23d2d83477f65bef11898062d76d26348d98eda, label "f�("
+Inputs: 1, outputs: 2
+
+REJECTED by the node:
+Client request error TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 13 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7.html#13 })
+
+Script exit code: 13 (label is not valid UTF-8)
+Failing script group: Outputs[0].Type
+Unsent tx hash: 0x352fa111a486a75e942edfa8b2602feaecb53f432ab43f5279e011e9c0def56b
+Mock transaction for ckb-debugger: ../evidence/testnet-bad-utf8.mock.json
+
